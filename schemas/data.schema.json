@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "School Promo Video Data Contract",
+  "type": "object",
+  "required": ["school_name", "major_name", "source_url", "mode", "tagline", "metrics", "awards", "fetched_at"],
+  "properties": {
+    "school_name": { "type": "string" },
+    "major_name": { "type": "string" },
+    "source_url": { "type": "string" },
+    "mode": { "type": "string", "enum": ["live", "fallback"] },
+    "tagline": { "type": "string" },
+    "fetched_at": { "type": "string" },
+    "note": { "type": "string" },
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["label", "value"],
+        "properties": {
+          "label": { "type": "string" },
+          "value": { "type": "string" },
+          "unit": { "type": "string" }
+        }
+      }
+    },
+    "awards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["year", "level", "title", "source_url"],
+        "properties": {
+          "year": { "type": "string" },
+          "level": { "type": "string" },
+          "title": { "type": "string" },
+          "source_url": { "type": "string" }
+        }
+      }
+    }
+  }
+}

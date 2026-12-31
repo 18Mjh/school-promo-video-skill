@@ -1,0 +1,35 @@
+{
+  "name": "academic-classic",
+  "display_name": "学术沉稳",
+  "description": "校庆 / 综合 / 基础学科：中性明亮、庄重大气、克制饱和度。",
+  "eq": {
+    "brightness": 0.03,
+    "contrast": 1.05,
+    "saturation": 0.96,
+    "gamma": 1.12
+  },
+  "colorbalance": {
+    "rs": 0.01,
+    "gs": 0.0,
+    "bs": 0.02,
+    "rm": 0.01,
+    "gm": 0.01,
+    "bm": 0.01,
+    "rh": 0.01,
+    "gh": 0.01,
+    "bh": 0.0
+  },
+  "curves": "all='0/0.04 0.25/0.29 0.5/0.55 0.75/0.79 1/0.97'",
+  "palette": {
+    "bg_top": [58, 38, 82],
+    "bg_bottom": [112, 86, 142],
+    "accent": [232, 194, 110],
+    "accent_secondary": [210, 224, 242],
+    "card_bg": [252, 251, 254],
+    "card_alpha": 236,
+    "text_primary": [42, 28, 62],
+    "text_on_dark": [250, 248, 254],
+    "text_muted": [104, 92, 126],
+    "glow": [238, 208, 138]
+  }
+}

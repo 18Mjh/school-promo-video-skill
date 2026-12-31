@@ -1,0 +1,14 @@
+{
+  "school_url": "https://www.tsinghua.edu.cn",
+  "major_name": "人工智能学院 / 智能科学与技术",
+  "style": {
+    "preset": "tech-blue",
+    "overrides": {}
+  },
+  "duration_sec": 15,
+  "intro_outro": {
+    "intro_ratio": 0.15,
+    "outro_ratio": 0.15
+  },
+  "fallback_awards_json": null
+}

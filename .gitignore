@@ -1,0 +1,14 @@
+# Local run artifacts & media
+runs/
+*.mp4
+*.wav
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db

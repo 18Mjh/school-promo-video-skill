@@ -1,0 +1,35 @@
+{
+  "name": "tech-blue",
+  "display_name": "科技蓝",
+  "description": "工科 / AI / 信息类专业：明亮清澈的冷调高对比画面，微蓝青阴影，锐利现代。",
+  "eq": {
+    "brightness": 0.04,
+    "contrast": 1.06,
+    "saturation": 1.12,
+    "gamma": 1.12
+  },
+  "colorbalance": {
+    "rs": -0.04,
+    "gs": 0.0,
+    "bs": 0.05,
+    "rm": -0.02,
+    "gm": 0.01,
+    "bm": 0.04,
+    "rh": -0.01,
+    "gh": 0.01,
+    "bh": 0.03
+  },
+  "curves": "all='0/0.04 0.25/0.30 0.5/0.56 0.75/0.80 1/0.98'",
+  "palette": {
+    "bg_top": [22, 48, 92],
+    "bg_bottom": [56, 118, 178],
+    "accent": [64, 212, 255],
+    "accent_secondary": [125, 240, 220],
+    "card_bg": [255, 255, 255],
+    "card_alpha": 232,
+    "text_primary": [18, 36, 68],
+    "text_on_dark": [248, 252, 255],
+    "text_muted": [82, 108, 145],
+    "glow": [100, 200, 255]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "warm-humanities",
+  "display_name": "人文暖",
+  "description": "人文 / 艺术 / 社科专业：通透暖调，柔和对比，自然纸感高光。",
+  "eq": {
+    "brightness": 0.04,
+    "contrast": 1.03,
+    "saturation": 1.06,
+    "gamma": 1.14
+  },
+  "colorbalance": {
+    "rs": 0.04,
+    "gs": 0.01,
+    "bs": -0.03,
+    "rm": 0.03,
+    "gm": 0.01,
+    "bm": -0.02,
+    "rh": 0.03,
+    "gh": 0.02,
+    "bh": -0.02
+  },
+  "curves": "all='0/0.05 0.25/0.31 0.5/0.57 0.75/0.81 1/0.98'",
+  "palette": {
+    "bg_top": [112, 68, 56],
+    "bg_bottom": [196, 138, 102],
+    "accent": [255, 196, 102],
+    "accent_secondary": [245, 224, 188],
+    "card_bg": [255, 252, 246],
+    "card_alpha": 236,
+    "text_primary": [64, 38, 28],
+    "text_on_dark": [255, 250, 242],
+    "text_muted": [128, 92, 74],
+    "glow": [255, 210, 145]
+  }
+}
